@@ -1,0 +1,6 @@
+{
+  "name": "Mana Store – Smart Grocery Queue Management System",
+  "description": "An interactive smart grocery queue management system with custom dashboards for customers, shopkeepers, and admins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
